@@ -1,0 +1,231 @@
+<!-- Hero Section -->
+<section class="bg-gradient-to-r from-purple-600 to-blue-600 text-white py-20">
+  <div class="max-w-4xl mx-auto text-center px-4">
+    <img src="https://via.placeholder.com/150" alt="Mr Taha Artist" class="mx-auto rounded-full shadow-xl border-4 border-white w-40 h-40 object-cover" />
+    <h1 class="text-4xl font-bold mt-6">Mr Taha Artist</h1>
+    <p class="mt-4 text-lg opacity-90">Soft Pastels • Graphite • Colour Portraits • Sketch & Painting</p>
+    <p class="mt-2 text-base opacity-80">Welcome to my official art gallery — explore my drawings, watch my videos, support my journey, or buy original artworks.</p>
+    <div class="mt-6 space-x-4">
+      <a href="#gallery" class="bg-white text-purple-700 px-5 py-3 rounded-full font-semibold shadow-lg">View Gallery</a>
+      <a href="#donate" class="bg-purple-900 text-white px-5 py-3 rounded-full font-semibold shadow-lg">Support Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- Hero Section Added -->
+<header style="text-align:center; padding:40px 20px;">
+  <img src="YOUR_PROFILE_IMAGE_HERE.jpg" alt="Mr Taha Artist" style="width:180px; height:180px; object-fit:cover; border-radius:50%; border:4px solid #fff; box-shadow:0 4px 20px rgba(0,0,0,0.2);">
+  <h1 style="margin-top:20px; font-size:2.5rem;">Mr Taha Artist</h1>
+  <p style="font-size:1.2rem; max-width:600px; margin:auto; opacity:0.9;">
+    Portrait • Sketch • Oil Pastels • Hyper Realism — Main apni art se logon ko inspire karta hoon. 
+    Mere artworks, tutorials, aur creative journey ko explore karein.
+  </p>
+</header>
+<!-- End Hero Section -->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mr Taha Artist — Portfolio</title>
+  <meta name="description" content="Portfolio of Mr Taha Artist — sketches, paintings, commissions & videos." />
+  <style>
+    /* Simple, responsive one-page portfolio styles */
+    :root{--accent:#ff6b6b;--bg:#0f0f10;--card:#111;--muted:#aaa}
+    *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#07101a,#0f0f10);color:#fff}
+    header{padding:28px 18px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand h1{font-size:20px;margin:0}
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px}
+    .hero{padding:28px 18px;display:grid;grid-template-columns:1fr;gap:18px}
+    .hero .intro{max-width:760px}
+    .buttons{display:flex;gap:10px;margin-top:12px}
+    .btn{background:var(--accent);border:none;padding:10px 14px;border-radius:8px;cursor:pointer;color:#111;font-weight:600}
+    .secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;padding:18px}
+    .card{background:var(--card);padding:8px;border-radius:10px;overflow:hidden;cursor:pointer}
+    .card img{width:100%;height:220px;object-fit:cover;display:block}
+    .video-wrap{padding:18px}
+    .video-wrap iframe{width:100%;height:420px;border:0;border-radius:8px}
+    footer{padding:18px;color:var(--muted);font-size:14px}
+    .donate{display:flex;gap:8px;align-items:center}
+    /* modal */
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:none;align-items:center;justify-content:center;padding:12px}
+    .modal.open{display:flex}
+    .modal .box{background:#070707;padding:18px;border-radius:10px;max-width:720px;width:100%}
+    form input,form textarea{width:100%;padding:8px;margin-top:8px;border-radius:8px;border:1px solid #222;background:#081018;color:#fff}
+    .row{display:flex;gap:8px}
+    @media(min-width:800px){.hero{grid-template-columns:1fr 360px}.video-wrap iframe{height:280px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div style="width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#ff9a9e,#fecfef);display:flex;align-items:center;justify-content:center;font-weight:700;color:#111">TA</div>
+      <div>
+        <h1>Mr Taha Artist</h1>
+        <div style="color:var(--muted);font-size:13px">Sketches • Paintings • Commissions</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+      <a href="#buy">Buy / Donate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="intro">
+      <h2 style="margin:0 0 6px 0">Hello — main Mr Taha Artist. Welcome to my art gallery.</h2>
+      <p style="color:var(--muted);line-height:1.5">Yahan aap mere latest sketches, oil/soft pastel portraits aur YouTube short videos dekh sakte hain. Agar aap mera kaam pasand karein to aap donate kar sakte hain ya commission ke liye order place kar sakte hain.</p>
+      <div class="buttons">
+        <button class="btn" onclick="openModal('donate')">Donate / Support</button>
+        <a class="btn secondary" href="#gallery">View Gallery</a>
+      </div>
+      <div style="margin-top:12px;color:var(--muted);font-size:13px">Pro tip: High-res photos + short videos sell better. Use clear lighting and a plain background for photos.</div>
+    </div>
+
+    <div style="background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:16px;border-radius:12px">
+      <div style="font-weight:700">Featured</div>
+      <div style="margin-top:12px"> 
+        <!-- Replace this with your featured artwork image -->
+        <img src="/images/featured.jpg" alt="Featured artwork" style="width:100%;border-radius:8px;max-height:320px;object-fit:cover">
+      </div>
+      <div style="display:flex;gap:8px;margin-top:12px">
+        <a class="btn" href="#buy">Buy Print</a>
+        <button class="btn secondary" onclick="openModal('contact')">Commission</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h3 style="padding:18px 18px 0 18px;margin:0">Gallery</h3>
+    <div class="gallery" id="galleryGrid">
+      <!-- Replace these image src with your own images. Keep names and sizes consistent. -->
+      <div class="card" onclick="openLightbox(0)"><img src="/images/art1.jpg" alt="art1"><div style="padding:8px;color:var(--muted);font-size:13px">Sketch — Pencil</div></div>
+      <div class="card" onclick="openLightbox(1)"><img src="/images/art2.jpg" alt="art2"><div style="padding:8px;color:var(--muted);font-size:13px">Soft Pastel Portrait</div></div>
+      <div class="card" onclick="openLightbox(2)"><img src="/images/art3.jpg" alt="art3"><div style="padding:8px;color:var(--muted);font-size:13px">Oil Pastel</div></div>
+      <div class="card" onclick="openLightbox(3)"><img src="/images/art4.jpg" alt="art4"><div style="padding:8px;color:var(--muted);font-size:13px">Digital Print</div></div>
+    </div>
+  </section>
+
+  <section id="videos" class="video-wrap">
+    <h3 style="padding:0 18px">Videos</h3>
+    <div style="padding:12px 18px">
+      <!-- Embed a YouTube short or video. Replace VIDEO_ID -->
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="buy" style="padding:18px">
+    <h3>Buy / Donate</h3>
+    <p style="color:var(--muted)">Simple ways to support: one-time donation, membership, or buy prints. Below buttons are placeholders — replace links with your Ko-fi / BuyMeACoffee / PayPal / Shop links.</p>
+    <div class="donate" style="margin-top:8px">
+      <a class="btn" href="https://ko-fi.com/YOUR_KOFI" target="_blank">Donate — Ko-fi</a>
+      <a class="btn" href="https://www.buymeacoffee.com/YOUR_HANDLE" target="_blank">Donate — BuyMeACoffee</a>
+      <a class="btn secondary" href="https://paypal.me/YOUR_PAYPAL" target="_blank">PayPal</a>
+    </div>
+    <div style="margin-top:12px;color:var(--muted)">Want prints or originals? Click <button class="btn secondary" onclick="openModal('order')">Place Order</button></div>
+  </section>
+
+  <footer id="contact">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div>
+        <strong>Mr Taha Artist</strong><br>
+        <span style="color:var(--muted)">Email: <a href="mailto:you@domain.com">you@domain.com</a></span>
+      </div>
+      <div style="color:var(--muted)">Follow: Instagram • YouTube • TikTok</div>
+    </div>
+    <div style="margin-top:12px;color:var(--muted);font-size:13px">© <span id="year"></span> Mr Taha Artist</div>
+  </footer>
+
+  <!-- Modals: donate, contact, order, lightbox -->
+  <div id="modal" class="modal" onclick="closeModal(event)">
+    <div class="box" id="modalBox">
+      <!-- content injected by JS -->
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const images = ['/images/art1.jpg','/images/art2.jpg','/images/art3.jpg','/images/art4.jpg'];
+
+    function openLightbox(i){
+      const html = `
+        <div style="text-align:right"><button class=\"btn secondary\" onclick=\"closeModal()\">Close</button></div>
+        <div style=\"margin-top:12px\"><img src=\"${images[i]}\" style=\"width:100%;height:auto;border-radius:8px\"></div>
+        <div style=\"margin-top:8px;color:var(--muted)\">Image ${i+1} — Description here</div>
+      `;
+      openModalWith(html);
+    }
+
+    function openModal(type){
+      if(type==='donate'){
+        openModalWith(`<h3>Support my art</h3><p style=\"color:var(--muted)\">Choose a platform to donate. Thank you!</p><div style=\"display:flex;gap:8px\"><a class=\"btn\" href=\"https://ko-fi.com/YOUR_KOFI\" target=\"_blank\">Ko-fi</a><a class=\"btn\" href=\"https://www.buymeacoffee.com/YOUR_HANDLE\" target=\"_blank\">Buy Me a Coffee</a><a class=\"btn secondary\" href=\"https://paypal.me/YOUR_PAYPAL\" target=\"_blank\">PayPal</a></div>`)
+      } else if(type==='contact'){
+        openModalWith(`<h3>Contact / Commission</h3><form onsubmit=\"submitContact(event)\"><input name=\"name\" placeholder=\"Your name\" required><input name=\"email\" placeholder=\"Email\" required><textarea name=\"msg\" placeholder=\"Details about the commission\" rows=4 required></textarea><div style=\"display:flex;gap:8px;margin-top:8px\"><button class=\"btn\" type=\"submit\">Send</button><button class=\"btn secondary\" type=\"button\" onclick=\"closeModal()\">Cancel</button></div></form>`)
+      } else if(type==='order'){
+        openModalWith(`<h3>Place Order (Prints / Originals)</h3><form onsubmit=\"submitOrder(event)\"><input name=\"name\" placeholder=\"Your name\" required><input name=\"email\" placeholder=\"Email\" required><input name=\"item\" placeholder=\"Which artwork (title or #)\" required><div style=\"row\"><input name=\"size\" placeholder=\"Size (e.g. A4, A3)\" required><input name=\"qty\" placeholder=\"Quantity\" required></div><textarea name=\"addr\" placeholder=\"Shipping address (city, country)\" rows=3 required></textarea><div style=\"display:flex;gap:8px;margin-top:8px\"><button class=\"btn\" type=\"submit\">Submit Order</button><button class=\"btn secondary\" type=\"button\" onclick=\"closeModal()\">Cancel</button></div></form>`)
+      }
+    }
+
+    function openModalWith(html){
+      document.getElementById('modalBox').innerHTML = html;
+      document.getElementById('modal').classList.add('open');
+    }
+    function closeModal(e){
+      if(e && e.target && e.target.id!=='modal') return; // click inside box -> ignore
+      document.getElementById('modal').classList.remove('open');
+    }
+
+    async function submitContact(e){
+      e.preventDefault();
+      const form = e.target; const data = new FormData(form);
+      // Replace the fetch URL with your server endpoint or use Formspree/Gumroad/email service
+      alert('Message sent! I will contact you on ' + data.get('email'));
+      closeModal();
+    }
+    async function submitOrder(e){
+      e.preventDefault();
+      const data = new FormData(e.target);
+      alert('Order received for ' + data.get('item') + '. I will email ' + data.get('email'));
+      closeModal();
+    }
+  </script>
+
+  <!--
+    HOW TO USE THIS FILE (Quick):
+    1) Replace /images/*.jpg with your images (same filenames or update the arrays). Put images in an "images" folder.
+    2) Replace VIDEO_ID with your YouTube video id.
+    3) Replace YOUR_KOFI / BUYME / PAYPAL links.
+    4) To accept card payments or build a real shop: integrate Shopify / WooCommerce /Stripe or use Gumroad/Etsy.
+       (See suggestions in the chat.)
+    5) Deploy: push to GitHub and enable GitHub Pages, or drag-and-drop to Netlify/Vercel (free tiers available).
+
+    Useful platforms:
+    - Donations / tip jars: Ko-fi, Buy Me a Coffee, PayPal. (Good for one-time tips and memberships.)
+    - Selling prints: Shopify (full shop), WooCommerce on WordPress (self-hosted), Gumroad or Etsy for simple sales.
+    - Free deploy: GitHub Pages, Netlify, Vercel.
+
+    If you want, I can:
+    - Replace placeholders with your real images & links (send images or links).
+    - Convert this to a WordPress theme or React page.
+  -->
+</body>
+</html>
+
+<!-- Updated Social Links -->
+<div id="social-links">
+<h2>Follow Me</h2>
+<p><strong>YouTube:</strong> <a href="https://youtube.com/@ArtisticJourneyTaha" target="_blank">@ArtisticJourneyTaha</a></p>
+<p><strong>TikTok:</strong> <a href="https://www.tiktok.com/@mrtahaartist" target="_blank">@mrtahaartist</a></p>
+<p><strong>Instagram:</strong>
+<br><a href="https://instagram.com/lunadreams_9" target="_blank">@lunadreams_9</a>
+<br><a href="https://instagram.com/mr.taha.artist_" target="_blank">@mr.taha.artist_</a>
+<br><a href="https://instagram.com/mrtahaartist4" target="_blank">@mrtahaartist4</a>
+<br><a href="https://instagram.com/mrtahaartist_" target="_blank">@mrtahaartist_</a>
+</p>
+</div>
+<!-- End Updated Social Links -->
